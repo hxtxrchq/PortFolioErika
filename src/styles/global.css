@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 bg-paper font-sans text-ink antialiased;
+    background-image: radial-gradient(circle at 90% 8%, rgb(228 87 46 / 18%) 0%, transparent 24%);
+  }
+
+  img {
+    @apply block max-w-full;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer components {
+  .layout {
+    @apply mx-auto w-[min(1240px,calc(100%-1.5rem))] md:w-[min(1240px,calc(100%-3rem))];
+  }
+
+  .panel {
+    @apply border border-black/20 bg-white;
+  }
+
+  .micro-tag {
+    @apply inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-black/65;
+  }
+
+  .micro-tag::before {
+    content: '';
+    @apply h-px w-8 bg-signature;
+  }
+
+  .heading-display {
+    @apply font-black uppercase tracking-ultra text-ink;
+    text-wrap: balance;
+  }
+
+  .signature-dot {
+    @apply inline-flex h-3 w-3 rounded-full bg-signature;
+  }
+
+  .btn-primary {
+    @apply relative inline-flex items-center justify-center border border-signature bg-signature px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-white transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signature focus-visible:ring-offset-2;
+  }
+
+  .btn-primary::after {
+    content: '';
+    @apply absolute inset-0 bg-ink transition duration-300;
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  .btn-primary span {
+    @apply relative z-10;
+  }
+
+  .btn-primary:hover::after {
+    transform: scaleX(1);
+  }
+
+  .btn-secondary {
+    @apply relative inline-flex items-center gap-2 px-1 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-signature focus-visible:ring-offset-2;
+  }
+
+  .btn-secondary::after {
+    content: '';
+    @apply absolute bottom-2 left-0 h-px w-full origin-left bg-ink transition duration-300;
+    transform: scaleX(0.16);
+  }
+
+  .btn-secondary:hover::after {
+    transform: scaleX(1);
+  }
+
+  .nav-link {
+    @apply relative py-1 text-black/70 transition;
+  }
+
+  .nav-link::after {
+    content: '';
+    @apply absolute bottom-0 left-0 h-px w-full origin-left bg-signature transition duration-300;
+    transform: scaleX(0);
+  }
+
+  .nav-link:hover::after {
+    transform: scaleX(1);
+  }
+
+  .editorial-card {
+    @apply border border-black/20 bg-white p-5 transition duration-300;
+  }
+
+  .editorial-card:hover {
+    @apply -translate-y-1 border-black/60;
+  }
+}
+
+@media (max-height: 860px) {
+  #inicio .hero-title {
+    font-size: clamp(1.35rem, 3.3vw, 3.3rem);
+    line-height: 0.94;
+  }
+
+  #inicio .btn-primary,
+  #inicio .btn-secondary {
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+  }
+}

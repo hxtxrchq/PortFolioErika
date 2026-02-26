@@ -12,7 +12,7 @@ export default function Portfolio() {
   return (
     <section id="portafolio" className="panel px-4 py-8 md:px-8 md:py-12">
       <Reveal>
-        <DeckHeading number="06" eyebrow="Portafolio / Casos" title="Case studies" />
+        <DeckHeading number="06" eyebrow="Portafolio / Casos" title="Casos de éxito" />
       </Reveal>
 
       <div className="grid gap-5">

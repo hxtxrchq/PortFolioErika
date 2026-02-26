@@ -8,7 +8,7 @@ export default function Experience() {
   return (
     <section id="logros" className="panel px-4 py-8 md:px-8 md:py-12">
       <Reveal>
-        <DeckHeading number="04" eyebrow="Experiencia & Logros" title="Metrics board" />
+        <DeckHeading number="04" eyebrow="Experiencia & Logros" title="Tablero de métricas" />
       </Reveal>
 
       <div className="grid gap-4 md:grid-cols-[1.1fr_0.9fr]">
@@ -35,7 +35,7 @@ export default function Experience() {
       </div>
 
       <Reveal className="mt-4 border border-black/20 p-4 md:mt-5 md:p-5" delay={0.1}>
-        <p className="text-[10px] uppercase tracking-[0.2em] text-black/55">Marcas / industrias (placeholder)</p>
+        <p className="text-[10px] uppercase tracking-[0.2em] text-black/55">Marcas / Industrias con las que he trabajado</p>
         <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-5">
           {logos.map((logo) => (
             <div key={logo} className="border border-black/20 bg-paper px-3 py-4 text-center text-[10px] uppercase tracking-[0.15em] text-black/50">

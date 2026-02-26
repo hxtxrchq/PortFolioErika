@@ -5,7 +5,7 @@ export const heroContent = {
   meta: [
     { label: 'Ubicación', value: 'Latam / Remote' },
     { label: 'Modalidad', value: 'Consultoría + Ejecución' },
-    { label: 'Enfoque', value: 'Strategy · Growth · Data' },
+    { label: 'Enfoque', value: 'Estrategia · Crecimiento · Datos' },
   ],
 }
 
@@ -87,7 +87,7 @@ export const portfolioCases = [
     problem: 'Problema: estancamiento en adquisición y poca claridad en el embudo de ventas.',
     strategy: 'Estrategia: rediseño comercial, segmentación y calendario de activaciones multicanal.',
     result: 'Resultado: estructura comercial más clara y crecimiento sostenido en oportunidades calificadas.',
-    tags: ['Strategy', 'Growth', 'Commercial'],
+    tags: ['Estrategia', 'Crecimiento', 'Comercial'],
     image: 'case1.jpg',
   },
   {
@@ -95,7 +95,7 @@ export const portfolioCases = [
     problem: 'Problema: campañas aisladas sin narrativa ni trazabilidad de resultados.',
     strategy: 'Estrategia: sistema de contenido, pauta y medición con tablero de decisiones semanales.',
     result: 'Resultado: mayor consistencia de marca y mejor lectura de retorno por canal.',
-    tags: ['Data', 'Strategy', 'Marketing'],
+    tags: ['Datos', 'Estrategia', 'Marketing'],
     image: 'case2.jpg',
   },
   {
@@ -103,7 +103,7 @@ export const portfolioCases = [
     problem: 'Problema: ejecución lenta entre áreas comerciales y marketing.',
     strategy: 'Estrategia: implementación de metodología por etapas, roles claros y seguimiento por hitos.',
     result: 'Resultado: decisiones más rápidas y operación comercial mejor sincronizada.',
-    tags: ['Process', 'Growth', 'Data'],
+    tags: ['Procesos', 'Crecimiento', 'Datos'],
     image: 'case3.jpg',
   },
 ]
